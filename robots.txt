@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://yayaayomi.github.io/pinsight/sitemap.xml
+Sitemap: https://pinsightdigitals-site.github.io/sitemap.xml

@@ -11,10 +11,13 @@
 <meta property="og:locale" content="en_NG">
 <meta property="og:title" content="Pinsight Digital Systems Lab | Digital Skills &amp; Consulting in Lagos">
 <meta property="og:description" content="Pinsight Digital Systems Lab in Lagos, Nigeria: digital skills training, career and business consulting, data services, and brand and social media services that turn confusion into clarity.">
-<!-- BEFORE LAUNCH: once you know the real web address, remove the two comment marks around these lines and replace YOUR-WEBSITE-ADDRESS.
-<link rel="canonical" href="https://YOUR-WEBSITE-ADDRESS/">
-<meta property="og:image" content="https://YOUR-WEBSITE-ADDRESS/images/share.jpg">
--->
+<!-- ✏️ LINK PREVIEW: if the web address changes, update the address in these lines -->
+<link rel="canonical" href="https://pinsightdigitals-site.github.io/">
+<meta property="og:url" content="https://pinsightdigitals-site.github.io/">
+<meta property="og:image" content="https://pinsightdigitals-site.github.io/images/pinsight-share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <!-- ✏️ EDIT HERE: business details Google reads (email, phone, social links in "sameAs") -->
 <script type="application/ld+json">
 {
@@ -612,6 +615,21 @@ footer{padding-bottom:90px}
 html.js .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
 html.js .reveal.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.hero::before,.hero::after,.hero-dots i,.motto-bar,.wa-float{animation:none!important}.hero-dots{display:none}html.js .reveal{opacity:1;transform:none}}
+
+/* ✏️ PAGE HEADER PHOTOS: each page header shows a photo behind a navy shade.
+   To change one, upload a new photo with the same name into the images folder:
+   academy.jpg, consulting.jpg, brand.jpg, data.jpg, portfolio.jpg, resources.jpg, contact.jpg
+   If a photo is missing, the header simply shows the navy colour. */
+.academy-hero,.consult-hero,.data-hero,.portfolio-hero,.blog-hero,.contact-hero{position:relative;isolation:isolate}
+.photo-head{background-size:cover!important;background-position:center!important}
+#page-academy .academy-hero{background:linear-gradient(100deg,rgba(1,32,55,.86) 0%,rgba(1,32,55,.72) 55%,rgba(1,32,55,.5)),url('images/academy.jpg') center/cover no-repeat,linear-gradient(135deg,var(--navy),var(--navy-mid))}
+#page-consulting .consult-hero{background:linear-gradient(100deg,rgba(1,32,55,.86) 0%,rgba(1,32,55,.72) 55%,rgba(1,32,55,.5)),url('images/consulting.jpg') center 30%/cover no-repeat,linear-gradient(135deg,var(--navy),var(--navy-mid))}
+#page-brand .consult-hero{background:linear-gradient(100deg,rgba(1,32,55,.86) 0%,rgba(1,32,55,.72) 55%,rgba(1,32,55,.5)),url('images/brand.jpg') center 35%/cover no-repeat,linear-gradient(135deg,var(--navy),var(--navy-mid))}
+#page-data .data-hero{background:linear-gradient(100deg,rgba(1,32,55,.86) 0%,rgba(1,32,55,.72) 55%,rgba(1,32,55,.5)),url('images/data.jpg') center/cover no-repeat,linear-gradient(135deg,var(--navy),var(--navy-mid))}
+#page-portfolio .portfolio-hero{background:linear-gradient(100deg,rgba(1,32,55,.86) 0%,rgba(1,32,55,.72) 55%,rgba(1,32,55,.5)),url('images/portfolio.jpg') center 30%/cover no-repeat,linear-gradient(135deg,var(--navy),var(--navy-mid))}
+#page-resources .blog-hero{background:linear-gradient(100deg,rgba(1,32,55,.86) 0%,rgba(1,32,55,.72) 55%,rgba(1,32,55,.5)),url('images/resources.jpg') center 30%/cover no-repeat,linear-gradient(135deg,var(--navy),var(--navy-mid))}
+#page-contact .contact-hero{background:linear-gradient(100deg,rgba(1,32,55,.86) 0%,rgba(1,32,55,.72) 55%,rgba(1,32,55,.5)),url('images/contact.jpg') center 25%/cover no-repeat,linear-gradient(135deg,var(--navy),var(--navy-mid))}
+@media(max-width:700px){#page-academy .academy-hero,#page-consulting .consult-hero,#page-brand .consult-hero,#page-data .data-hero,#page-portfolio .portfolio-hero,#page-resources .blog-hero,#page-contact .contact-hero{background-position:center,65% center,center!important}}
 </style>
 </head>
 <body>
