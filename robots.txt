@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://pinsightdigitals-site.github.io/sitemap.xml
+Sitemap: https://pinsight-hubs.github.io/pinsightdigitals/sitemap.xml
